@@ -31,7 +31,7 @@ Note: The actual document folders (001/, 002/) and generated JSON files are excl
 
 ## Document Sources
 
-- **Main document folders**: [Google Drive](https://drive.google.com/drive/folders/1TrGxDGQLDLZu1vvvZDBAh-e7wN3y6Hoz) - Contains folders 001/ and 002/ with court documents
+- **Main document folders**: [Google Drive](https://drive.google.com/drive/folders/1hTNH5woIRio578onLGElkTWofUSWRoH_) - Contains folders 001/ and 002/ with court documents
 - **House Democrats packet**: [Original PDF](https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/evo-media-document/packet_redacted_noid.pdf) - Converted to text as `house_dems.txt`
 
 ## Requirements
@@ -44,7 +44,7 @@ Note: The actual document folders (001/, 002/) and generated JSON files are excl
 
 ### 1. Obtain Documents
 
-Download documents from the [Google Drive folder](https://drive.google.com/drive/folders/1TrGxDGQLDLZu1vvvZDBAh-e7wN3y6Hoz) and place the extracted court document `.txt` files in numbered folders (e.g., `001/`, `002/`).
+Download documents from the [Google Drive folder](https://drive.google.com/drive/folders/1hTNH5woIRio578onLGElkTWofUSWRoH_) and place the extracted court document `.txt` files in numbered folders (e.g., `001/`, `002/`).
 
 ### 2. Process Documents
 
@@ -166,3 +166,4 @@ This project is for educational and research purposes. The court documents thems
 
 - Built with [Meilisearch](https://www.meilisearch.com) for fast, typo-tolerant search
 - Court documents are public records from various legal proceedings
+
